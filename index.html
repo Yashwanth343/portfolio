@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Yashwanth Portfolio</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+/* NAVBAR */
+
+header{
+background: linear-gradient(90deg,#0d6efd,#6610f2);
+border-radius:10px;
+padding:10px;
+}
+
+.logo-text{
+color:white;
+font-size:24px;
+font-weight:bold;
+}
+
+.nav-link{
+color:white !important;
+margin:5px;
+}
+
+.nav-link:hover{
+background:white;
+color:#0d6efd !important;
+}
+
+
+/* HERO */
+
+.hero{
+background:linear-gradient(120deg,#0d6efd,#6610f2);
+color:white;
+padding:40px;
+border-radius:15px;
+}
+
+
+/* PROFILE */
+
+.profile-img{
+width:250px;
+height:250px;
+border-radius:100%;
+object-fit:cover;
+border:6px solid white;
+box-shadow:0 4px 15px rgba(0,0,0,0.3);
+}
+
+
+/* PROJECT */
+
+.project-card{height:100%;}
+.project-img{height:220px;object-fit:cover;}
+
+
+/* SKILLS */
+
+.skills-section{margin-top:60px;}
+
+.skill-card{
+padding:25px;
+border-radius:15px;
+color:white;
+text-align:center;
+font-weight:bold;
+transition:0.3s;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+.skill-card:hover{transform:scale(1.08);}
+
+.html{background:linear-gradient(45deg,#ff512f,#dd2476);}
+.css{background:linear-gradient(45deg,#2193b0,#6dd5ed);}
+.bootstrap{background:linear-gradient(45deg,#6a11cb,#2575fc);}
+.js{background:linear-gradient(45deg,#f7971e,#ffd200);}
+.python{background:linear-gradient(45deg,#56ab2f,#a8e063);}
+.django{background:linear-gradient(45deg,#0f2027,#203a43,#2c5364);}
+.sqlite{background:linear-gradient(45deg,#bdc3c7,#2c3e50);}
+
+
+/* CONTACT */
+
+.contact-section{margin-top:60px;}
+
+.contact-box{
+border:3px solid #ccc;
+border-radius:29px;
+padding:22px;
+text-align:center;
+}
+
+.contact-box a{
+text-decoration:none;
+color:black;
+}
+
+</style>
+</head>
+
+<body>
+
+
+<!-- NAVBAR -->
+
+<div class="container mt-3">
+
+<header class="d-flex justify-content-between align-items-center">
+
+<span class="logo-text">
+Yashwanth Portfolio
+</span>
+
+<ul class="nav">
+
+<li class="nav-item">
+<a class="nav-link" href="#">Home</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#projects">Projects</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#contact">Contact</a>
+</li>
+
+</ul>
+
+</header>
+
+</div>
+
+
+
+<!-- HERO -->
+
+<div class="container hero mt-4">
+
+<div class="row align-items-center">
+
+<div class="col-md-6">
+
+<h1>Hi, I'm A Yashwanth</h1>
+
+<p>
+<p>
+I am an enthusiastic developer focused on building real-time web applications
+using modern technologies. I have hands-on experience working with HTML, CSS,
+Bootstrap, JavaScript, Python, and Django to create responsive and user-friendly
+applications.
+<p>
+    
+</p>
+I am passionate about web development, problem solving, and continuously
+improving my technical skills by working on practical and real-world projects.
+</p>
+</p>
+
+</div>
+
+<div class="col-md-6 text-center">
+
+<img src="yash4-removebg-preview.png"
+class="profile-img">
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- PROJECTS -->
+
+<div class="container mt-5" id="projects">
+
+<h2 class="text-center mb-4">
+My Projects
+</h2>
+
+<div class="row g-4">
+
+
+<div class="col-md-4">
+
+<div class="card project-card h-100">
+
+<img src="brain1.jpg" class="card-img-top project-img">
+
+<div class="card-body">
+
+<h5>Brain Buzz</h5>
+<p>HTML, CSS, Bootstrap, JavaScript</p>
+
+</div>
+
+</div>
+
+</div>
+
+
+<div class="col-md-4">
+
+<div class="card project-card h-100">
+
+<img src="craft.jpg" class="card-img-top project-img">
+
+<div class="card-body">
+
+<h5>Career Advisor</h5>
+<p>Python, HTML, CSS, Bootstrap</p>
+
+</div>
+
+</div>
+
+</div>
+
+
+<div class="col-md-4">
+
+<div class="card project-card h-100">
+
+<img src="sps.jpg" class="card-img-top project-img">
+
+<div class="card-body">
+
+<h5>Smart Pantry</h5>
+<p>Python, Django, SQLite</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- SKILLS -->
+
+<div class="container skills-section" id="skills">
+
+<h2 class="text-center mb-4">
+My Skills
+</h2>
+
+<div class="row g-4">
+
+<div class="col-md-3"><div class="skill-card html">HTML</div></div>
+<div class="col-md-3"><div class="skill-card css">CSS</div></div>
+<div class="col-md-3"><div class="skill-card bootstrap">Bootstrap</div></div>
+<div class="col-md-3"><div class="skill-card js">JavaScript</div></div>
+<div class="col-md-3"><div class="skill-card python">Python</div></div>
+<div class="col-md-3"><div class="skill-card django">Django</div></div>
+<div class="col-md-3"><div class="skill-card sqlite">SQLite</div></div>
+
+</div>
+
+</div>
+
+
+
+<!-- CONTACT -->
+
+<div class="container contact-section" id="contact">
+
+<h2 class="text-center mb-4">
+Contact Me
+</h2>
+
+<div class="row justify-content-center g-4">
+
+
+<div class="col-md-3">
+<div class="contact-box">
+<h5>Gmail</h5>
+
+<a href="mailto:yashwanthaagunuri15@gmail.com">
+yashwanthaagunuri15@gmail.com
+</a>
+
+</div>
+</div>
+
+
+<div class="col-md-3">
+<div class="contact-box">
+<h5>LinkedIn</h5>
+
+<a href="https://www.linkedin.com/in/yashwanth-aagunuri-a91937366?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">
+Yashwanth Aagunuri
+</a>
+
+</div>
+</div>
+
+
+<div class="col-md-3">
+<div class="contact-box">
+<h5>GitHub</h5>
+
+<a href="https://github.com/Yashwanth343" target="_blank">
+Yashwanth343
+</a>
+
+</div>
+</div>
+
+
+</div>
+
+</div>
+
+
+
+<!-- FOOTER -->
+
+<footer class="d-flex justify-content-between py-3 my-4 border-top">
+
+<span>
+© 2026 A Yashwanth | All rights reserved.
+</span>
+
+<ul class="nav">
+
+<li class="nav-item">
+<a class="nav-link" href="https://github.com/Yashwanth343">GitHub</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="https://www.linkedin.com/in/yashwanth-aagunuri-a91937366?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">LinkedIn</a>
+</li>
+
+</ul>
+
+</footer>
+
+
+</body>
+</html>
